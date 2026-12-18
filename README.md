@@ -4,6 +4,8 @@
 
 Object Sentinel bir videoyu kare kare izler. Hareketsiz kalan nesneleri bulur, onları bırakan kişiyi takip eder ve nesne sahipsiz kalınca alarm üretir. Sahip sırtı dönük bile olsa geri döndüğünde onu tanır ve alarmı kapatır.
 
+> 🎓 Bu proje bir **Yapay Zeka dersi ödevi** olarak geliştirilmiştir.
+>
 > Bu depo projenin **tanıtım sayfasıdır**; kaynak kodu içermez.
 
 ![Terk edilmiş çanta alarmı](images/alarm-video1.png)
@@ -112,5 +114,7 @@ Tamamı **işlemci üzerinde** çalışır, ekran kartı gerekmez (video 1 için
 ## Geliştirici
 
 **Merve Özberk**
+
+Yapay Zeka dersi ödevi olarak hazırlanmıştır.
 
 Kaynak kod özel bir depoda tutulmaktadır. Deneme videoları bu depoya dahil değildir.
