@@ -110,6 +110,13 @@ Tamamı **işlemci üzerinde** çalışır, ekran kartı gerekmez (video 1 için
 
 ---
 
+## Kaynakça
+
+- **Veri seti:** ABODA (Abandoned Object Dataset), Image and Machine Perception Lab, Academia Sinica. Deneme videoları bu veri setindendir; videolar bu depoya dahil değildir. http://imp.iis.sinica.edu.tw/ABODA/
+- K. Lin, S.-C. Chen, C.-S. Chen, D.-T. Lin, Y.-P. Hung, "Abandoned object detection via temporal consistency modeling and back-tracing verification for visual surveillance," *IEEE Transactions on Information Forensics and Security*, 10(7), 1359–1370, 2015.
+
+---
+
 ## Geliştirici
 
 **Merve Özberk**
