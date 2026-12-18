@@ -17,7 +17,7 @@ Object Sentinel bir videoyu kare kare izler. Hareketsiz kalan nesneleri bulur, o
 | --- | --- |
 | Sahnede hareketsiz kalan bir şey var mı? | Arka plan modeli donmuş sahneye göre değişen ve yerinden kıpırdamayan nesneleri bulur. |
 | Bu gerçekten bir eşya mı, yoksa ışık değişimi veya duran bir insan mı? | Yeni kenar, parlaklık farkı ve nesne dedektörü ile **doğrulanır**; sahte adaylar elenir. |
-| Nesnenin sahibi kim, nerede? | Nesnenin yanında en uzun süre bulunan kişi sahip seçilir ve takip edilir. |
+| Nesnenin sahibi kim, nerede? | Nesnenin yanında en uzun süre bulunan kişi sahip seçilir; görünümü re-ID modeliyle öğrenilir, kişi takip edilir ve görüş alanından çıkıp geri dönse bile tanınır. |
 | Ne zaman alarm verilir? | Sahip uzaklaştıktan sonra nesne **5 saniye** sahipsiz kalırsa. |
 | Sahip geri gelirse? | Derin öğrenme tabanlı kişi tanıma ile sahip, **sırtı dönükken bile** tanınır ve alarm söner. |
 
